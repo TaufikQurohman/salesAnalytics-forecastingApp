@@ -6,6 +6,12 @@ Sales Analytics & Forecasting App is a Streamlit dashboard for exploring sales p
 
 The app can run with the default dataset in `dataset/train.csv` or with a file uploaded by the user.
 
+## Live App
+
+The deployed Streamlit app is available here:
+
+https://salesanalytics-forecastingapp-vqts8vhwsxpgklcgexgfr3.streamlit.app/
+
 ## Main Features
 
 - Upload CSV/XLSX sales data
