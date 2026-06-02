@@ -110,16 +110,6 @@ Run the Streamlit app:
 streamlit run app.py
 ```
 
-## Screenshots
-
-Add screenshots here after running the app:
-
-```text
-screenshots/overview.png
-screenshots/product-analysis.png
-screenshots/forecasting.png
-```
-
 ## Forecasting Method
 
 The app aggregates sales into monthly revenue with two columns:
@@ -153,10 +143,3 @@ When evaluation is possible, the app reports:
 - MAE
 - RMSE
 - MAPE
-
-## Future Improvements
-
-- Add screenshot assets for portfolio presentation
-- Add richer anomaly explanations
-- Add PDF or HTML report export
-- Add profit analysis only when the dataset includes a valid `Profit` column
